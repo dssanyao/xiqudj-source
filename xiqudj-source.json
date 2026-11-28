@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "updated": "2026-11-17",
+    "updated": "2026-11-28",
     "tracks": [
         {
             "key": "夸定云（DJ版 · 张口妞版）|张口妞",
@@ -4233,6 +4233,2809 @@
                 "manyao"
             ],
             "source_url": "https://www.douyin.com/search/%E6%A2%A8%E5%9B%AD%E6%88%8F%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "王强点兵（DJ版）|张口妞",
+            "title": "王强点兵（DJ版）",
+            "singer": "张口妞",
+            "opera": "豫剧《穆桂英挂帅》",
+            "genre": "yuju",
+            "grade": "S",
+            "bpm": 138,
+            "duration": 194,
+            "scenes": [
+                "guangchang",
+                "jianshen"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%8E%8B%E5%BC%BA%E7%82%B9%E5%85%B5%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "夸青天（DJ版）|DJ铁柱",
+            "title": "夸青天（DJ版）",
+            "singer": "DJ铁柱",
+            "opera": "豫剧《包青天》",
+            "genre": "yuju",
+            "grade": "S",
+            "bpm": 132,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%A4%B8%E9%9D%92%E5%A4%A9%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "十保官（DJ版）|DJ阿杰",
+            "title": "十保官（DJ版）",
+            "singer": "DJ阿杰",
+            "opera": "豫剧《十保官》",
+            "genre": "yuju",
+            "grade": "A",
+            "bpm": 128,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%8D%81%E4%BF%9D%E5%AE%98%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "红灯记·痛说革命家史（DJ版）|DJ小辣椒",
+            "title": "红灯记·痛说革命家史（DJ版）",
+            "singer": "DJ小辣椒",
+            "opera": "豫剧《红灯记》",
+            "genre": "yuju",
+            "grade": "A",
+            "bpm": 124,
+            "duration": 206,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%BA%A2%E7%81%AF%E8%AE%B0%C2%B7%E7%97%9B%E8%AF%B4%E9%9D%A9%E5%91%BD%E5%AE%B6%E5%8F%B2%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "江姐·绣红旗（DJ版）|DJ中原",
+            "title": "江姐·绣红旗（DJ版）",
+            "singer": "DJ中原",
+            "opera": "豫剧《江姐》",
+            "genre": "yuju",
+            "grade": "A",
+            "bpm": 126,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%B1%9F%E5%A7%90%C2%B7%E7%BB%A3%E7%BA%A2%E6%97%97%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "白毛女·喜儿（DJ版）|DJ阿杰",
+            "title": "白毛女·喜儿（DJ版）",
+            "singer": "DJ阿杰",
+            "opera": "豫剧《白毛女》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang",
+                "jianshen"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%99%BD%E6%AF%9B%E5%A5%B3%C2%B7%E5%96%9C%E5%84%BF%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "花木兰·木兰从军（DJ版）|DJ小辣椒",
+            "title": "花木兰·木兰从军（DJ版）",
+            "singer": "DJ小辣椒",
+            "opera": "豫剧《花木兰》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 130,
+            "duration": 194,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%8A%B1%E6%9C%A8%E5%85%B0%C2%B7%E6%9C%A8%E5%85%B0%E4%BB%8E%E5%86%9B%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "杨门女将·巡营（DJ版）|DJ铁柱",
+            "title": "杨门女将·巡营（DJ版）",
+            "singer": "DJ铁柱",
+            "opera": "豫剧《杨门女将》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 130,
+            "duration": 196,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%9D%A8%E9%97%A8%E5%A5%B3%E5%B0%86%C2%B7%E5%B7%A1%E8%90%A5%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "对花枪·姜桂枝（DJ版）|DJ中原",
+            "title": "对花枪·姜桂枝（DJ版）",
+            "singer": "DJ中原",
+            "opera": "豫剧《对花枪》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%AF%B9%E8%8A%B1%E6%9E%AA%C2%B7%E5%A7%9C%E6%A1%82%E6%9E%9D%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "樊梨花·薛丁山（DJ版）|DJ阿杰",
+            "title": "樊梨花·薛丁山（DJ版）",
+            "singer": "DJ阿杰",
+            "opera": "豫剧《樊梨花》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%A8%8A%E6%A2%A8%E8%8A%B1%C2%B7%E8%96%9B%E4%B8%81%E5%B1%B1%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "辕门斩子·杨延辉（DJ版）|DJ铁柱",
+            "title": "辕门斩子·杨延辉（DJ版）",
+            "singer": "DJ铁柱",
+            "opera": "豫剧《辕门斩子》",
+            "genre": "yuju",
+            "grade": "A",
+            "bpm": 128,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%BE%95%E9%97%A8%E6%96%A9%E5%AD%90%C2%B7%E6%9D%A8%E5%BB%B6%E8%BE%89%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "狸猫换太子·狸猫（DJ版）|DJ小辣椒",
+            "title": "狸猫换太子·狸猫（DJ版）",
+            "singer": "DJ小辣椒",
+            "opera": "豫剧《狸猫换太子》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%8B%B8%E7%8C%AB%E6%8D%A2%E5%A4%AA%E5%AD%90%C2%B7%E7%8B%B8%E7%8C%AB%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "赵氏孤儿·赵武（DJ版）|DJ中原",
+            "title": "赵氏孤儿·赵武（DJ版）",
+            "singer": "DJ中原",
+            "opera": "豫剧《赵氏孤儿》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%B5%B5%E6%B0%8F%E5%AD%A4%E5%84%BF%C2%B7%E8%B5%B5%E6%AD%A6%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "宇宙锋·赵艳容（DJ版）|DJ阿杰",
+            "title": "宇宙锋·赵艳容（DJ版）",
+            "singer": "DJ阿杰",
+            "opera": "豫剧《宇宙锋》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%AE%87%E5%AE%99%E9%94%8B%C2%B7%E8%B5%B5%E8%89%B3%E5%AE%B9%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "吕布与貂蝉·貂蝉（DJ版）|DJ小辣椒",
+            "title": "吕布与貂蝉·貂蝉（DJ版）",
+            "singer": "DJ小辣椒",
+            "opera": "豫剧《吕布与貂蝉》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%90%95%E5%B8%83%E4%B8%8E%E8%B2%82%E8%9D%89%C2%B7%E8%B2%82%E8%9D%89%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "佘太君（DJ版）|DJ中原",
+            "title": "佘太君（DJ版）",
+            "singer": "DJ中原",
+            "opera": "豫剧《佘太君》",
+            "genre": "yuju",
+            "grade": "C",
+            "bpm": 126,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%BD%98%E5%A4%AA%E5%90%9B%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "花枪缘（DJ版）|DJ阿杰",
+            "title": "花枪缘（DJ版）",
+            "singer": "DJ阿杰",
+            "opera": "豫剧《花枪缘》",
+            "genre": "yuju",
+            "grade": "C",
+            "bpm": 128,
+            "duration": 196,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%8A%B1%E6%9E%AA%E7%BC%98%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "赵五娘（DJ版）|DJ铁柱",
+            "title": "赵五娘（DJ版）",
+            "singer": "DJ铁柱",
+            "opera": "豫剧《赵五娘》",
+            "genre": "yuju",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%B5%B5%E4%BA%94%E5%A8%98%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "窦娥冤·斩窦娥（DJ版）|DJ小辣椒",
+            "title": "窦娥冤·斩窦娥（DJ版）",
+            "singer": "DJ小辣椒",
+            "opera": "豫剧《窦娥冤》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%AA%A6%E5%A8%A5%E5%86%A4%C2%B7%E6%96%A9%E7%AA%A6%E5%A8%A5%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "孟姜女（DJ版）|DJ中原",
+            "title": "孟姜女（DJ版）",
+            "singer": "DJ中原",
+            "opera": "豫剧《孟姜女》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%AD%9F%E5%A7%9C%E5%A5%B3%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "梁祝·祝英台（DJ版）|DJ阿杰",
+            "title": "梁祝·祝英台（DJ版）",
+            "singer": "DJ阿杰",
+            "opera": "豫剧《梁祝》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%A2%81%E7%A5%9D%C2%B7%E7%A5%9D%E8%8B%B1%E5%8F%B0%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "西厢记·崔莺莺（DJ版）|DJ小辣椒",
+            "title": "西厢记·崔莺莺（DJ版）",
+            "singer": "DJ小辣椒",
+            "opera": "豫剧《西厢记》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%A5%BF%E5%8E%A2%E8%AE%B0%C2%B7%E5%B4%94%E8%8E%BA%E8%8E%BA%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "牡丹亭·杜丽娘（DJ版）|DJ中原",
+            "title": "牡丹亭·杜丽娘（DJ版）",
+            "singer": "DJ中原",
+            "opera": "豫剧《牡丹亭》",
+            "genre": "yuju",
+            "grade": "A",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%89%A1%E4%B8%B9%E4%BA%AD%C2%B7%E6%9D%9C%E4%B8%BD%E5%A8%98%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "白蛇传·白素贞（DJ版）|DJ阿杰",
+            "title": "白蛇传·白素贞（DJ版）",
+            "singer": "DJ阿杰",
+            "opera": "豫剧《白蛇传》",
+            "genre": "yuju",
+            "grade": "A",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%99%BD%E8%9B%87%E4%BC%A0%C2%B7%E7%99%BD%E7%B4%A0%E8%B4%9E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "断桥·白娘子（DJ版）|DJ铁柱",
+            "title": "断桥·白娘子（DJ版）",
+            "singer": "DJ铁柱",
+            "opera": "豫剧《断桥》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%96%AD%E6%A1%A5%C2%B7%E7%99%BD%E5%A8%98%E5%AD%90%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "五世请缨·佘太君（DJ版）|DJ小辣椒",
+            "title": "五世请缨·佘太君（DJ版）",
+            "singer": "DJ小辣椒",
+            "opera": "豫剧《五世请缨》",
+            "genre": "yuju",
+            "grade": "C",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%BA%94%E4%B8%96%E8%AF%B7%E7%BC%A8%C2%B7%E4%BD%98%E5%A4%AA%E5%90%9B%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "破洪州·杨六郎（DJ版）|DJ中原",
+            "title": "破洪州·杨六郎（DJ版）",
+            "singer": "DJ中原",
+            "opera": "豫剧《破洪州》",
+            "genre": "yuju",
+            "grade": "C",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%A0%B4%E6%B4%AA%E5%B7%9E%C2%B7%E6%9D%A8%E5%85%AD%E9%83%8E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "春秋配·姜秋莲（DJ版）|DJ阿杰",
+            "title": "春秋配·姜秋莲（DJ版）",
+            "singer": "DJ阿杰",
+            "opera": "豫剧《春秋配》",
+            "genre": "yuju",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%98%A5%E7%A7%8B%E9%85%8D%C2%B7%E5%A7%9C%E7%A7%8B%E8%8E%B2%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "抱琵琶（DJ版）|DJ铁柱",
+            "title": "抱琵琶（DJ版）",
+            "singer": "DJ铁柱",
+            "opera": "豫剧《抱琵琶》",
+            "genre": "yuju",
+            "grade": "C",
+            "bpm": 122,
+            "duration": 204,
+            "scenes": [
+                "chenlian"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%8A%B1%E7%90%B5%E7%90%B6%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "游龟山（DJ版）|DJ小辣椒",
+            "title": "游龟山（DJ版）",
+            "singer": "DJ小辣椒",
+            "opera": "豫剧《游龟山》",
+            "genre": "yuju",
+            "grade": "C",
+            "bpm": 122,
+            "duration": 204,
+            "scenes": [
+                "chenlian"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%B8%B8%E9%BE%9F%E5%B1%B1%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "对绣鞋（DJ版）|DJ中原",
+            "title": "对绣鞋（DJ版）",
+            "singer": "DJ中原",
+            "opera": "豫剧《对绣鞋》",
+            "genre": "yuju",
+            "grade": "C",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%AF%B9%E7%BB%A3%E9%9E%8B%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "卖苗郎（DJ版）|DJ阿杰",
+            "title": "卖苗郎（DJ版）",
+            "singer": "DJ阿杰",
+            "opera": "豫剧《卖苗郎》",
+            "genre": "yuju",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%8D%96%E8%8B%97%E9%83%8E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "唐宫娇女（DJ版）|DJ铁柱",
+            "title": "唐宫娇女（DJ版）",
+            "singer": "DJ铁柱",
+            "opera": "豫剧《唐宫娇女》",
+            "genre": "yuju",
+            "grade": "C",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%94%90%E5%AE%AB%E5%A8%87%E5%A5%B3%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "南阳关（DJ版）|DJ小辣椒",
+            "title": "南阳关（DJ版）",
+            "singer": "DJ小辣椒",
+            "opera": "豫剧《南阳关》",
+            "genre": "yuju",
+            "grade": "C",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%8D%97%E9%98%B3%E5%85%B3%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "红灯记·李玉和（DJ版）|DJ中原",
+            "title": "红灯记·李玉和（DJ版）",
+            "singer": "DJ中原",
+            "opera": "豫剧《红灯记》",
+            "genre": "yuju",
+            "grade": "A",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%BA%A2%E7%81%AF%E8%AE%B0%C2%B7%E6%9D%8E%E7%8E%89%E5%92%8C%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "沙家浜·阿庆嫂（DJ版）|DJ阿杰",
+            "title": "沙家浜·阿庆嫂（DJ版）",
+            "singer": "DJ阿杰",
+            "opera": "豫剧《沙家浜》",
+            "genre": "yuju",
+            "grade": "A",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%B2%99%E5%AE%B6%E6%B5%9C%C2%B7%E9%98%BF%E5%BA%86%E5%AB%82%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "杜鹃山·柯湘（DJ版）|DJ铁柱",
+            "title": "杜鹃山·柯湘（DJ版）",
+            "singer": "DJ铁柱",
+            "opera": "豫剧《杜鹃山》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%9D%9C%E9%B9%83%E5%B1%B1%C2%B7%E6%9F%AF%E6%B9%98%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "智取威虎山·杨子荣（DJ版）|DJ小辣椒",
+            "title": "智取威虎山·杨子荣（DJ版）",
+            "singer": "DJ小辣椒",
+            "opera": "豫剧《智取威虎山》",
+            "genre": "yuju",
+            "grade": "A",
+            "bpm": 130,
+            "duration": 196,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%99%BA%E5%8F%96%E5%A8%81%E8%99%8E%E5%B1%B1%C2%B7%E6%9D%A8%E5%AD%90%E8%8D%A3%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "刘胡兰（DJ版）|DJ中原",
+            "title": "刘胡兰（DJ版）",
+            "singer": "DJ中原",
+            "opera": "豫剧《刘胡兰》",
+            "genre": "yuju",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%88%98%E8%83%A1%E5%85%B0%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "倒霉大叔的婚事（DJ版）|DJ阿杰",
+            "title": "倒霉大叔的婚事（DJ版）",
+            "singer": "DJ阿杰",
+            "opera": "豫剧《倒霉大叔的婚事》",
+            "genre": "yuju",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 196,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%80%92%E9%9C%89%E5%A4%A7%E5%8F%94%E7%9A%84%E5%A9%9A%E4%BA%8B%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "打渔杀家（DJ版）|DJ京韵",
+            "title": "打渔杀家（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《打渔杀家》",
+            "genre": "jingju",
+            "grade": "A",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%89%93%E6%B8%94%E6%9D%80%E5%AE%B6%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "汾河湾（DJ版）|DJ霸王",
+            "title": "汾河湾（DJ版）",
+            "singer": "DJ霸王",
+            "opera": "京剧《汾河湾》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%B1%BE%E6%B2%B3%E6%B9%BE%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "珠帘寨（DJ版）|DJ孔明",
+            "title": "珠帘寨（DJ版）",
+            "singer": "DJ孔明",
+            "opera": "京剧《珠帘寨》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%8F%A0%E5%B8%98%E5%AF%A8%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "战太平（DJ版）|DJ霸王",
+            "title": "战太平（DJ版）",
+            "singer": "DJ霸王",
+            "opera": "京剧《战太平》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 130,
+            "duration": 196,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%88%98%E5%A4%AA%E5%B9%B3%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "将相和·廉颇（DJ版）|DJ孔明",
+            "title": "将相和·廉颇（DJ版）",
+            "singer": "DJ孔明",
+            "opera": "京剧《将相和》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%B0%86%E7%9B%B8%E5%92%8C%C2%B7%E5%BB%89%E9%A2%87%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "伍子胥·芦中人（DJ版）|DJ京韵",
+            "title": "伍子胥·芦中人（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《伍子胥》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%BC%8D%E5%AD%90%E8%83%A5%C2%B7%E8%8A%A6%E4%B8%AD%E4%BA%BA%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "法门寺（DJ版）|DJ包公",
+            "title": "法门寺（DJ版）",
+            "singer": "DJ包公",
+            "opera": "京剧《法门寺》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%B3%95%E9%97%A8%E5%AF%BA%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "御碑亭（DJ版）|DJ京韵",
+            "title": "御碑亭（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《御碑亭》",
+            "genre": "jingju",
+            "grade": "C",
+            "bpm": 122,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%BE%A1%E7%A2%91%E4%BA%AD%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "太真外传（DJ版）|DJ京韵",
+            "title": "太真外传（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《太真外传》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%A4%AA%E7%9C%9F%E5%A4%96%E4%BC%A0%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "姚期（DJ版）|DJ霸王",
+            "title": "姚期（DJ版）",
+            "singer": "DJ霸王",
+            "opera": "京剧《姚期》",
+            "genre": "jingju",
+            "grade": "C",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%A7%9A%E6%9C%9F%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "秦香莲（DJ版）|DJ包公",
+            "title": "秦香莲（DJ版）",
+            "singer": "DJ包公",
+            "opera": "京剧《秦香莲》",
+            "genre": "jingju",
+            "grade": "A",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%A7%A6%E9%A6%99%E8%8E%B2%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "包青天（DJ版）|DJ包公",
+            "title": "包青天（DJ版）",
+            "singer": "DJ包公",
+            "opera": "京剧《包青天》",
+            "genre": "jingju",
+            "grade": "A",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%8C%85%E9%9D%92%E5%A4%A9%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "程婴救孤·程婴（DJ版）|DJ京韵",
+            "title": "程婴救孤·程婴（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《程婴救孤》",
+            "genre": "jingju",
+            "grade": "A",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%A8%8B%E5%A9%B4%E6%95%91%E5%AD%A4%C2%B7%E7%A8%8B%E5%A9%B4%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "白蛇传·断桥（DJ版）|DJ京韵",
+            "title": "白蛇传·断桥（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《白蛇传》",
+            "genre": "jingju",
+            "grade": "A",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%99%BD%E8%9B%87%E4%BC%A0%C2%B7%E6%96%AD%E6%A1%A5%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "白蛇传·许仙（DJ版）|DJ京韵",
+            "title": "白蛇传·许仙（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《白蛇传》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%99%BD%E8%9B%87%E4%BC%A0%C2%B7%E8%AE%B8%E4%BB%99%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "三家店（DJ版）|DJ霸王",
+            "title": "三家店（DJ版）",
+            "singer": "DJ霸王",
+            "opera": "京剧《霸王别姬》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%B8%89%E5%AE%B6%E5%BA%97%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "贵妃醉酒·百花亭（DJ版）|DJ京韵",
+            "title": "贵妃醉酒·百花亭（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《贵妃醉酒》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 210,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%B4%B5%E5%A6%83%E9%86%89%E9%85%92%C2%B7%E7%99%BE%E8%8A%B1%E4%BA%AD%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "锁麟囊·赵守贞（DJ版）|DJ京韵",
+            "title": "锁麟囊·赵守贞（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《锁麟囊》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E9%94%81%E9%BA%9F%E5%9B%8A%C2%B7%E8%B5%B5%E5%AE%88%E8%B4%9E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "四郎探母·杨四郎（DJ版）|DJ京韵",
+            "title": "四郎探母·杨四郎（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《四郎探母》",
+            "genre": "jingju",
+            "grade": "A",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%9B%9B%E9%83%8E%E6%8E%A2%E6%AF%8D%C2%B7%E6%9D%A8%E5%9B%9B%E9%83%8E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "空城计·诸葛亮（DJ版）|DJ孔明",
+            "title": "空城计·诸葛亮（DJ版）",
+            "singer": "DJ孔明",
+            "opera": "京剧《空城计》",
+            "genre": "jingju",
+            "grade": "A",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "chezai"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%A9%BA%E5%9F%8E%E8%AE%A1%C2%B7%E8%AF%B8%E8%91%9B%E4%BA%AE%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "定军山·黄忠（DJ版）|DJ霸王",
+            "title": "定军山·黄忠（DJ版）",
+            "singer": "DJ霸王",
+            "opera": "京剧《定军山》",
+            "genre": "jingju",
+            "grade": "A",
+            "bpm": 130,
+            "duration": 196,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%AE%9A%E5%86%9B%E5%B1%B1%C2%B7%E9%BB%84%E5%BF%A0%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "捉放曹·陈宫（DJ版）|DJ京韵",
+            "title": "捉放曹·陈宫（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《捉放曹》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%8D%89%E6%94%BE%E6%9B%B9%C2%B7%E9%99%88%E5%AE%AB%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "野猪林·林冲（DJ版）|DJ京韵",
+            "title": "野猪林·林冲（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《野猪林》",
+            "genre": "jingju",
+            "grade": "A",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E9%87%8E%E7%8C%AA%E6%9E%97%C2%B7%E6%9E%97%E5%86%B2%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "群英会·周瑜（DJ版）|DJ孔明",
+            "title": "群英会·周瑜（DJ版）",
+            "singer": "DJ孔明",
+            "opera": "京剧《群英会》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%BE%A4%E8%8B%B1%E4%BC%9A%C2%B7%E5%91%A8%E7%91%9C%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "甘露寺·刘备（DJ版）|DJ孔明",
+            "title": "甘露寺·刘备（DJ版）",
+            "singer": "DJ孔明",
+            "opera": "京剧《甘露寺》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%94%98%E9%9C%B2%E5%AF%BA%C2%B7%E5%88%98%E5%A4%87%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "龙凤呈祥·孙尚香（DJ版）|DJ京韵",
+            "title": "龙凤呈祥·孙尚香（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《龙凤呈祥》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E9%BE%99%E5%87%A4%E5%91%88%E7%A5%A5%C2%B7%E5%AD%99%E5%B0%9A%E9%A6%99%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "将相和·蔺相如（DJ版）|DJ霸王",
+            "title": "将相和·蔺相如（DJ版）",
+            "singer": "DJ霸王",
+            "opera": "京剧《将相和》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%B0%86%E7%9B%B8%E5%92%8C%C2%B7%E8%94%BA%E7%9B%B8%E5%A6%82%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "伍子胥·申包胥（DJ版）|DJ京韵",
+            "title": "伍子胥·申包胥（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《伍子胥》",
+            "genre": "jingju",
+            "grade": "C",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%BC%8D%E5%AD%90%E8%83%A5%C2%B7%E7%94%B3%E5%8C%85%E8%83%A5%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "生死恨·韩玉娘（DJ版）|DJ京韵",
+            "title": "生死恨·韩玉娘（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《生死恨》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 118,
+            "duration": 212,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%94%9F%E6%AD%BB%E6%81%A8%C2%B7%E9%9F%A9%E7%8E%89%E5%A8%98%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "荒山泪·张慧珠（DJ版）|DJ京韵",
+            "title": "荒山泪·张慧珠（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《荒山泪》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 210,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%8D%92%E5%B1%B1%E6%B3%AA%C2%B7%E5%BC%A0%E6%85%A7%E7%8F%A0%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "三娘教子·王春娥（DJ版）|DJ京韵",
+            "title": "三娘教子·王春娥（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《三娘教子》",
+            "genre": "jingju",
+            "grade": "C",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%B8%89%E5%A8%98%E6%95%99%E5%AD%90%C2%B7%E7%8E%8B%E6%98%A5%E5%A8%A5%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "清风亭·贺氏（DJ版）|DJ京韵",
+            "title": "清风亭·贺氏（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《清风亭》",
+            "genre": "jingju",
+            "grade": "C",
+            "bpm": 118,
+            "duration": 210,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%B8%85%E9%A3%8E%E4%BA%AD%C2%B7%E8%B4%BA%E6%B0%8F%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "钓金龟·张义（DJ版）|DJ霸王",
+            "title": "钓金龟·张义（DJ版）",
+            "singer": "DJ霸王",
+            "opera": "京剧《钓金龟》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E9%92%93%E9%87%91%E9%BE%9F%C2%B7%E5%BC%A0%E4%B9%89%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "窦娥冤·窦娥（DJ版）|DJ京韵",
+            "title": "窦娥冤·窦娥（DJ版）",
+            "singer": "DJ京韵",
+            "opera": "京剧《窦娥冤》",
+            "genre": "jingju",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%AA%A6%E5%A8%A5%E5%86%A4%C2%B7%E7%AA%A6%E5%A8%A5%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "铡美案·陈世美（DJ版）|DJ包公",
+            "title": "铡美案·陈世美（DJ版）",
+            "singer": "DJ包公",
+            "opera": "京剧《铡美案》",
+            "genre": "jingju",
+            "grade": "A",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E9%93%A1%E7%BE%8E%E6%A1%88%C2%B7%E9%99%88%E4%B8%96%E7%BE%8E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "女驸马·冯素珍（DJ版）|DJ状元红",
+            "title": "女驸马·冯素珍（DJ版）",
+            "singer": "DJ状元红",
+            "opera": "黄梅戏《女驸马》",
+            "genre": "huangmei",
+            "grade": "A",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%A5%B3%E9%A9%B8%E9%A9%AC%C2%B7%E5%86%AF%E7%B4%A0%E7%8F%8D%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "女驸马·李郎（DJ版）|DJ黄梅",
+            "title": "女驸马·李郎（DJ版）",
+            "singer": "DJ黄梅",
+            "opera": "黄梅戏《女驸马》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%A5%B3%E9%A9%B8%E9%A9%AC%C2%B7%E6%9D%8E%E9%83%8E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "女驸马·公主（DJ版）|DJ对花",
+            "title": "女驸马·公主（DJ版）",
+            "singer": "DJ对花",
+            "opera": "黄梅戏《女驸马》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%A5%B3%E9%A9%B8%E9%A9%AC%C2%B7%E5%85%AC%E4%B8%BB%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "梁祝·梁山伯（DJ版）|DJ黄梅",
+            "title": "梁祝·梁山伯（DJ版）",
+            "singer": "DJ黄梅",
+            "opera": "黄梅戏《梁祝》",
+            "genre": "huangmei",
+            "grade": "A",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%A2%81%E7%A5%9D%C2%B7%E6%A2%81%E5%B1%B1%E4%BC%AF%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "梁祝·十八里相送（DJ版）|DJ对花",
+            "title": "梁祝·十八里相送（DJ版）",
+            "singer": "DJ对花",
+            "opera": "黄梅戏《梁祝》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%A2%81%E7%A5%9D%C2%B7%E5%8D%81%E5%85%AB%E9%87%8C%E7%9B%B8%E9%80%81%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "红楼梦·林黛玉（DJ版）|DJ状元红",
+            "title": "红楼梦·林黛玉（DJ版）",
+            "singer": "DJ状元红",
+            "opera": "黄梅戏《红楼梦》",
+            "genre": "huangmei",
+            "grade": "A",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%BA%A2%E6%A5%BC%E6%A2%A6%C2%B7%E6%9E%97%E9%BB%9B%E7%8E%89%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "红楼梦·贾宝玉（DJ版）|DJ黄梅",
+            "title": "红楼梦·贾宝玉（DJ版）",
+            "singer": "DJ黄梅",
+            "opera": "黄梅戏《红楼梦》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%BA%A2%E6%A5%BC%E6%A2%A6%C2%B7%E8%B4%BE%E5%AE%9D%E7%8E%89%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "红楼梦·薛宝钗（DJ版）|DJ对花",
+            "title": "红楼梦·薛宝钗（DJ版）",
+            "singer": "DJ对花",
+            "opera": "黄梅戏《红楼梦》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%BA%A2%E6%A5%BC%E6%A2%A6%C2%B7%E8%96%9B%E5%AE%9D%E9%92%97%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "夫妻观灯（DJ版）|DJ黄梅",
+            "title": "夫妻观灯（DJ版）",
+            "singer": "DJ黄梅",
+            "opera": "黄梅戏《夫妻观灯》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%A4%AB%E5%A6%BB%E8%A7%82%E7%81%AF%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "游龙戏凤（DJ版）|DJ对花",
+            "title": "游龙戏凤（DJ版）",
+            "singer": "DJ对花",
+            "opera": "黄梅戏《游龙戏凤》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%B8%B8%E9%BE%99%E6%88%8F%E5%87%A4%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "打猪草·王二姐（DJ版）|DJ黄梅",
+            "title": "打猪草·王二姐（DJ版）",
+            "singer": "DJ黄梅",
+            "opera": "黄梅戏《打猪草》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 198,
+            "scenes": [
+                "guangchang",
+                "chenlian"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%89%93%E7%8C%AA%E8%8D%89%C2%B7%E7%8E%8B%E4%BA%8C%E5%A7%90%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "孟姜女·孟姜女调（DJ版）|DJ状元红",
+            "title": "孟姜女·孟姜女调（DJ版）",
+            "singer": "DJ状元红",
+            "opera": "黄梅戏《孟姜女》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 210,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%AD%9F%E5%A7%9C%E5%A5%B3%C2%B7%E5%AD%9F%E5%A7%9C%E5%A5%B3%E8%B0%83%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "王小六打豆腐·王小六（DJ版）|DJ对花",
+            "title": "王小六打豆腐·王小六（DJ版）",
+            "singer": "DJ对花",
+            "opera": "黄梅戏《王小六打豆腐》",
+            "genre": "huangmei",
+            "grade": "C",
+            "bpm": 126,
+            "duration": 196,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%8E%8B%E5%B0%8F%E5%85%AD%E6%89%93%E8%B1%86%E8%85%90%C2%B7%E7%8E%8B%E5%B0%8F%E5%85%AD%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "花开花放（DJ版）|DJ黄梅",
+            "title": "花开花放（DJ版）",
+            "singer": "DJ黄梅",
+            "opera": "黄梅戏《花开花放》",
+            "genre": "huangmei",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%8A%B1%E5%BC%80%E8%8A%B1%E6%94%BE%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "江山大观（DJ版）|DJ状元红",
+            "title": "江山大观（DJ版）",
+            "singer": "DJ状元红",
+            "opera": "黄梅戏《江山大观》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%B1%9F%E5%B1%B1%E5%A4%A7%E8%A7%82%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "百花赠剑（DJ版）|DJ对花",
+            "title": "百花赠剑（DJ版）",
+            "singer": "DJ对花",
+            "opera": "黄梅戏《百花赠剑》",
+            "genre": "huangmei",
+            "grade": "C",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%99%BE%E8%8A%B1%E8%B5%A0%E5%89%91%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "山伯临终·梁山伯（DJ版）|DJ黄梅",
+            "title": "山伯临终·梁山伯（DJ版）",
+            "singer": "DJ黄梅",
+            "opera": "黄梅戏《梁祝》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 118,
+            "duration": 212,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%B1%B1%E4%BC%AF%E4%B8%B4%E7%BB%88%C2%B7%E6%A2%81%E5%B1%B1%E4%BC%AF%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "牛郎织女·牛郎（DJ版）|DJ状元红",
+            "title": "牛郎织女·牛郎（DJ版）",
+            "singer": "DJ状元红",
+            "opera": "黄梅戏《牛郎织女》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%89%9B%E9%83%8E%E7%BB%87%E5%A5%B3%C2%B7%E7%89%9B%E9%83%8E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "牛郎织女·织女（DJ版）|DJ对花",
+            "title": "牛郎织女·织女（DJ版）",
+            "singer": "DJ对花",
+            "opera": "黄梅戏《牛郎织女》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "chenlian"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%89%9B%E9%83%8E%E7%BB%87%E5%A5%B3%C2%B7%E7%BB%87%E5%A5%B3%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "小辞店（DJ版）|DJ状元红",
+            "title": "小辞店（DJ版）",
+            "singer": "DJ状元红",
+            "opera": "黄梅戏《小辞店》",
+            "genre": "huangmei",
+            "grade": "C",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%B0%8F%E8%BE%9E%E5%BA%97%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "春江月（DJ版）|DJ对花",
+            "title": "春江月（DJ版）",
+            "singer": "DJ对花",
+            "opera": "黄梅戏《春江月》",
+            "genre": "huangmei",
+            "grade": "C",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "chenlian"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%98%A5%E6%B1%9F%E6%9C%88%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "对花·姐对花（DJ版）|DJ对花",
+            "title": "对花·姐对花（DJ版）",
+            "singer": "DJ对花",
+            "opera": "黄梅戏《对花》",
+            "genre": "huangmei",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%AF%B9%E8%8A%B1%C2%B7%E5%A7%90%E5%AF%B9%E8%8A%B1%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "梁祝·英台（DJ版）|DJ黄梅",
+            "title": "梁祝·英台（DJ版）",
+            "singer": "DJ黄梅",
+            "opera": "黄梅戏《梁祝》",
+            "genre": "huangmei",
+            "grade": "C",
+            "bpm": 122,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%A2%81%E7%A5%9D%C2%B7%E8%8B%B1%E5%8F%B0%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "红楼梦·黛玉（DJ版）|DJ状元红",
+            "title": "红楼梦·黛玉（DJ版）",
+            "singer": "DJ状元红",
+            "opera": "黄梅戏《红楼梦》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%BA%A2%E6%A5%BC%E6%A2%A6%C2%B7%E9%BB%9B%E7%8E%89%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "夫妻观灯·花灯（DJ版）|DJ黄梅",
+            "title": "夫妻观灯·花灯（DJ版）",
+            "singer": "DJ黄梅",
+            "opera": "黄梅戏《夫妻观灯》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%A4%AB%E5%A6%BB%E8%A7%82%E7%81%AF%C2%B7%E8%8A%B1%E7%81%AF%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "游龙戏凤·游龙（DJ版）|DJ对花",
+            "title": "游龙戏凤·游龙（DJ版）",
+            "singer": "DJ对花",
+            "opera": "黄梅戏《游龙戏凤》",
+            "genre": "huangmei",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%B8%B8%E9%BE%99%E6%88%8F%E5%87%A4%C2%B7%E6%B8%B8%E9%BE%99%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "孟姜女·长城（DJ版）|DJ状元红",
+            "title": "孟姜女·长城（DJ版）",
+            "singer": "DJ状元红",
+            "opera": "黄梅戏《孟姜女》",
+            "genre": "huangmei",
+            "grade": "C",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%AD%9F%E5%A7%9C%E5%A5%B3%C2%B7%E9%95%BF%E5%9F%8E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "王小六打豆腐·豆腐（DJ版）|DJ对花",
+            "title": "王小六打豆腐·豆腐（DJ版）",
+            "singer": "DJ对花",
+            "opera": "黄梅戏《王小六打豆腐》",
+            "genre": "huangmei",
+            "grade": "C",
+            "bpm": 126,
+            "duration": 196,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%8E%8B%E5%B0%8F%E5%85%AD%E6%89%93%E8%B1%86%E8%85%90%C2%B7%E8%B1%86%E8%85%90%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "花开花放·花花世界（DJ版）|DJ黄梅",
+            "title": "花开花放·花花世界（DJ版）",
+            "singer": "DJ黄梅",
+            "opera": "黄梅戏《花开花放》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%8A%B1%E5%BC%80%E8%8A%B1%E6%94%BE%C2%B7%E8%8A%B1%E8%8A%B1%E4%B8%96%E7%95%8C%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "天仙配·董永（DJ版）|DJ状元红",
+            "title": "天仙配·董永（DJ版）",
+            "singer": "DJ状元红",
+            "opera": "黄梅戏《天仙配》",
+            "genre": "huangmei",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%A4%A9%E4%BB%99%E9%85%8D%C2%B7%E8%91%A3%E6%B0%B8%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "梁祝·马文才（DJ版）|DJ梁祝",
+            "title": "梁祝·马文才（DJ版）",
+            "singer": "DJ梁祝",
+            "opera": "越剧《梁山伯与祝英台》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%A2%81%E7%A5%9D%C2%B7%E9%A9%AC%E6%96%87%E6%89%8D%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "红楼梦·王熙凤（DJ版）|DJ越韵",
+            "title": "红楼梦·王熙凤（DJ版）",
+            "singer": "DJ越韵",
+            "opera": "越剧《红楼梦》",
+            "genre": "yueju",
+            "grade": "A",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%BA%A2%E6%A5%BC%E6%A2%A6%C2%B7%E7%8E%8B%E7%86%99%E5%87%A4%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "红楼梦·贾母（DJ版）|DJ凤冠",
+            "title": "红楼梦·贾母（DJ版）",
+            "singer": "DJ凤冠",
+            "opera": "越剧《红楼梦》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%BA%A2%E6%A5%BC%E6%A2%A6%C2%B7%E8%B4%BE%E6%AF%8D%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "红楼梦·晴雯（DJ版）|DJ梁祝",
+            "title": "红楼梦·晴雯（DJ版）",
+            "singer": "DJ梁祝",
+            "opera": "越剧《红楼梦》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%BA%A2%E6%A5%BC%E6%A2%A6%C2%B7%E6%99%B4%E9%9B%AF%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "西厢记·红娘（DJ版）|DJ越韵",
+            "title": "西厢记·红娘（DJ版）",
+            "singer": "DJ越韵",
+            "opera": "越剧《西厢记》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%A5%BF%E5%8E%A2%E8%AE%B0%C2%B7%E7%BA%A2%E5%A8%98%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "西厢记·张生（DJ版）|DJ凤冠",
+            "title": "西厢记·张生（DJ版）",
+            "singer": "DJ凤冠",
+            "opera": "越剧《西厢记》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 204,
+            "scenes": [
+                "chenlian"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%A5%BF%E5%8E%A2%E8%AE%B0%C2%B7%E5%BC%A0%E7%94%9F%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "五女拜寿·翠花（DJ版）|DJ梁祝",
+            "title": "五女拜寿·翠花（DJ版）",
+            "singer": "DJ梁祝",
+            "opera": "越剧《五女拜寿》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%BA%94%E5%A5%B3%E6%8B%9C%E5%AF%BF%C2%B7%E7%BF%A0%E8%8A%B1%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "五女拜寿·邹应龙（DJ版）|DJ越韵",
+            "title": "五女拜寿·邹应龙（DJ版）",
+            "singer": "DJ越韵",
+            "opera": "越剧《五女拜寿》",
+            "genre": "yueju",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%BA%94%E5%A5%B3%E6%8B%9C%E5%AF%BF%C2%B7%E9%82%B9%E5%BA%94%E9%BE%99%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "孔雀东南飞·刘兰芝（DJ版）|DJ凤冠",
+            "title": "孔雀东南飞·刘兰芝（DJ版）",
+            "singer": "DJ凤冠",
+            "opera": "越剧《孔雀东南飞》",
+            "genre": "yueju",
+            "grade": "A",
+            "bpm": 118,
+            "duration": 212,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%AD%94%E9%9B%80%E4%B8%9C%E5%8D%97%E9%A3%9E%C2%B7%E5%88%98%E5%85%B0%E8%8A%9D%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "孔雀东南飞·焦仲卿（DJ版）|DJ梁祝",
+            "title": "孔雀东南飞·焦仲卿（DJ版）",
+            "singer": "DJ梁祝",
+            "opera": "越剧《孔雀东南飞》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 210,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%AD%94%E9%9B%80%E4%B8%9C%E5%8D%97%E9%A3%9E%C2%B7%E7%84%A6%E4%BB%B2%E5%8D%BF%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "碧玉簪·李秀英（DJ版）|DJ越韵",
+            "title": "碧玉簪·李秀英（DJ版）",
+            "singer": "DJ越韵",
+            "opera": "越剧《碧玉簪》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 210,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%A2%A7%E7%8E%89%E7%B0%AA%C2%B7%E6%9D%8E%E7%A7%80%E8%8B%B1%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "碧玉簪·王玉林（DJ版）|DJ凤冠",
+            "title": "碧玉簪·王玉林（DJ版）",
+            "singer": "DJ凤冠",
+            "opera": "越剧《碧玉簪》",
+            "genre": "yueju",
+            "grade": "C",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%A2%A7%E7%8E%89%E7%B0%AA%C2%B7%E7%8E%8B%E7%8E%89%E6%9E%97%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "柳毅传书·柳毅（DJ版）|DJ梁祝",
+            "title": "柳毅传书·柳毅（DJ版）",
+            "singer": "DJ梁祝",
+            "opera": "越剧《柳毅传书》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%9F%B3%E6%AF%85%E4%BC%A0%E4%B9%A6%C2%B7%E6%9F%B3%E6%AF%85%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "柳毅传书·龙女（DJ版）|DJ越韵",
+            "title": "柳毅传书·龙女（DJ版）",
+            "singer": "DJ越韵",
+            "opera": "越剧《柳毅传书》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "chenlian"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%9F%B3%E6%AF%85%E4%BC%A0%E4%B9%A6%C2%B7%E9%BE%99%E5%A5%B3%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "盘夫索夫·严兰贞（DJ版）|DJ凤冠",
+            "title": "盘夫索夫·严兰贞（DJ版）",
+            "singer": "DJ凤冠",
+            "opera": "越剧《盘夫索夫》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%9B%98%E5%A4%AB%E7%B4%A2%E5%A4%AB%C2%B7%E4%B8%A5%E5%85%B0%E8%B4%9E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "盘夫索夫·曾荣（DJ版）|DJ梁祝",
+            "title": "盘夫索夫·曾荣（DJ版）",
+            "singer": "DJ梁祝",
+            "opera": "越剧《盘夫索夫》",
+            "genre": "yueju",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%9B%98%E5%A4%AB%E7%B4%A2%E5%A4%AB%C2%B7%E6%9B%BE%E8%8D%A3%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "白蛇传·小青（DJ版）|DJ越韵",
+            "title": "白蛇传·小青（DJ版）",
+            "singer": "DJ越韵",
+            "opera": "越剧《白蛇传》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "chenlian"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%99%BD%E8%9B%87%E4%BC%A0%C2%B7%E5%B0%8F%E9%9D%92%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "孟丽君·皇甫少华（DJ版）|DJ凤冠",
+            "title": "孟丽君·皇甫少华（DJ版）",
+            "singer": "DJ凤冠",
+            "opera": "越剧《孟丽君》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%AD%9F%E4%B8%BD%E5%90%9B%C2%B7%E7%9A%87%E7%94%AB%E5%B0%91%E5%8D%8E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "珍珠塔·陈翠娥（DJ版）|DJ梁祝",
+            "title": "珍珠塔·陈翠娥（DJ版）",
+            "singer": "DJ梁祝",
+            "opera": "越剧《珍珠塔》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%8F%8D%E7%8F%A0%E5%A1%94%C2%B7%E9%99%88%E7%BF%A0%E5%A8%A5%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "珍珠塔·方卿（DJ版）|DJ越韵",
+            "title": "珍珠塔·方卿（DJ版）",
+            "singer": "DJ越韵",
+            "opera": "越剧《珍珠塔》",
+            "genre": "yueju",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%8F%8D%E7%8F%A0%E5%A1%94%C2%B7%E6%96%B9%E5%8D%BF%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "血手印·王千金（DJ版）|DJ凤冠",
+            "title": "血手印·王千金（DJ版）",
+            "singer": "DJ凤冠",
+            "opera": "越剧《血手印》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%A1%80%E6%89%8B%E5%8D%B0%C2%B7%E7%8E%8B%E5%8D%83%E9%87%91%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "血手印·林招凤（DJ版）|DJ梁祝",
+            "title": "血手印·林招凤（DJ版）",
+            "singer": "DJ梁祝",
+            "opera": "越剧《血手印》",
+            "genre": "yueju",
+            "grade": "C",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%A1%80%E6%89%8B%E5%8D%B0%C2%B7%E6%9E%97%E6%8B%9B%E5%87%A4%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "双珠凤·秋江（DJ版）|DJ越韵",
+            "title": "双珠凤·秋江（DJ版）",
+            "singer": "DJ越韵",
+            "opera": "越剧《双珠凤》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%8F%8C%E7%8F%A0%E5%87%A4%C2%B7%E7%A7%8B%E6%B1%9F%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "双珠凤·辨真（DJ版）|DJ凤冠",
+            "title": "双珠凤·辨真（DJ版）",
+            "singer": "DJ凤冠",
+            "opera": "越剧《双珠凤》",
+            "genre": "yueju",
+            "grade": "C",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%8F%8C%E7%8F%A0%E5%87%A4%C2%B7%E8%BE%A8%E7%9C%9F%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "桃花扇·李香君（DJ版）|DJ梁祝",
+            "title": "桃花扇·李香君（DJ版）",
+            "singer": "DJ梁祝",
+            "opera": "越剧《桃花扇》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%A1%83%E8%8A%B1%E6%89%87%C2%B7%E6%9D%8E%E9%A6%99%E5%90%9B%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "桃花扇·侯方域（DJ版）|DJ越韵",
+            "title": "桃花扇·侯方域（DJ版）",
+            "singer": "DJ越韵",
+            "opera": "越剧《桃花扇》",
+            "genre": "yueju",
+            "grade": "C",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%A1%83%E8%8A%B1%E6%89%87%C2%B7%E4%BE%AF%E6%96%B9%E5%9F%9F%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "牡丹亭·柳梦梅（DJ版）|DJ凤冠",
+            "title": "牡丹亭·柳梦梅（DJ版）",
+            "singer": "DJ凤冠",
+            "opera": "越剧《牡丹亭》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 118,
+            "duration": 210,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%89%A1%E4%B8%B9%E4%BA%AD%C2%B7%E6%9F%B3%E6%A2%A6%E6%A2%85%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "牡丹亭·春香（DJ版）|DJ梁祝",
+            "title": "牡丹亭·春香（DJ版）",
+            "singer": "DJ梁祝",
+            "opera": "越剧《牡丹亭》",
+            "genre": "yueju",
+            "grade": "C",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%89%A1%E4%B8%B9%E4%BA%AD%C2%B7%E6%98%A5%E9%A6%99%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "山河恋·别窑（DJ版）|DJ越韵",
+            "title": "山河恋·别窑（DJ版）",
+            "singer": "DJ越韵",
+            "opera": "越剧《山河恋》",
+            "genre": "yueju",
+            "grade": "C",
+            "bpm": 122,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%B1%B1%E6%B2%B3%E6%81%8B%C2%B7%E5%88%AB%E7%AA%91%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "家·觉慧（DJ版）|DJ凤冠",
+            "title": "家·觉慧（DJ版）",
+            "singer": "DJ凤冠",
+            "opera": "越剧《家》",
+            "genre": "yueju",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%AE%B6%C2%B7%E8%A7%89%E6%85%A7%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "铡美案·后三对（DJ版）|DJ秦声",
+            "title": "铡美案·后三对（DJ版）",
+            "singer": "DJ秦声",
+            "opera": "秦腔《铡美案》",
+            "genre": "qinqiang",
+            "grade": "S",
+            "bpm": 130,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E9%93%A1%E7%BE%8E%E6%A1%88%C2%B7%E5%90%8E%E4%B8%89%E5%AF%B9%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "三滴血·王妈（DJ版）|DJ火焰",
+            "title": "三滴血·王妈（DJ版）",
+            "singer": "DJ火焰",
+            "opera": "秦腔《三滴血》",
+            "genre": "qinqiang",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%B8%89%E6%BB%B4%E8%A1%80%C2%B7%E7%8E%8B%E5%A6%88%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "三滴血·周仁（DJ版）|DJ秦声",
+            "title": "三滴血·周仁（DJ版）",
+            "singer": "DJ秦声",
+            "opera": "秦腔《三滴血》",
+            "genre": "qinqiang",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%B8%89%E6%BB%B4%E8%A1%80%C2%B7%E5%91%A8%E4%BB%81%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "周仁回府·周仁（DJ版）|DJ秦声",
+            "title": "周仁回府·周仁（DJ版）",
+            "singer": "DJ秦声",
+            "opera": "秦腔《周仁回府》",
+            "genre": "qinqiang",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%91%A8%E4%BB%81%E5%9B%9E%E5%BA%9C%C2%B7%E5%91%A8%E4%BB%81%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "金沙滩·杨七郎（DJ版）|DJ火焰",
+            "title": "金沙滩·杨七郎（DJ版）",
+            "singer": "DJ火焰",
+            "opera": "秦腔《金沙滩》",
+            "genre": "qinqiang",
+            "grade": "A",
+            "bpm": 130,
+            "duration": 196,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E9%87%91%E6%B2%99%E6%BB%A9%C2%B7%E6%9D%A8%E4%B8%83%E9%83%8E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "金沙滩·杨宗保（DJ版）|DJ秦声",
+            "title": "金沙滩·杨宗保（DJ版）",
+            "singer": "DJ秦声",
+            "opera": "秦腔《金沙滩》",
+            "genre": "qinqiang",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E9%87%91%E6%B2%99%E6%BB%A9%C2%B7%E6%9D%A8%E5%AE%97%E4%BF%9D%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "火焰驹·黄天化（DJ版）|DJ秦声",
+            "title": "火焰驹·黄天化（DJ版）",
+            "singer": "DJ秦声",
+            "opera": "秦腔《火焰驹》",
+            "genre": "qinqiang",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%81%AB%E7%84%B0%E9%A9%B9%C2%B7%E9%BB%84%E5%A4%A9%E5%8C%96%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "火焰驹·李奇（DJ版）|DJ火焰",
+            "title": "火焰驹·李奇（DJ版）",
+            "singer": "DJ火焰",
+            "opera": "秦腔《火焰驹》",
+            "genre": "qinqiang",
+            "grade": "C",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%81%AB%E7%84%B0%E9%A9%B9%C2%B7%E6%9D%8E%E5%A5%87%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "玉堂春·苏三（DJ版）|DJ秦声",
+            "title": "玉堂春·苏三（DJ版）",
+            "singer": "DJ秦声",
+            "opera": "秦腔《玉堂春》",
+            "genre": "qinqiang",
+            "grade": "A",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%8E%89%E5%A0%82%E6%98%A5%C2%B7%E8%8B%8F%E4%B8%89%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "玉堂春·王金龙（DJ版）|DJ火焰",
+            "title": "玉堂春·王金龙（DJ版）",
+            "singer": "DJ火焰",
+            "opera": "秦腔《玉堂春》",
+            "genre": "qinqiang",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%8E%89%E5%A0%82%E6%98%A5%C2%B7%E7%8E%8B%E9%87%91%E9%BE%99%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "打金枝·公主（DJ版）|DJ秦声",
+            "title": "打金枝·公主（DJ版）",
+            "singer": "DJ秦声",
+            "opera": "秦腔《打金枝》",
+            "genre": "qinqiang",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%89%93%E9%87%91%E6%9E%9D%C2%B7%E5%85%AC%E4%B8%BB%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "五典坡·薛平贵（DJ版）|DJ秦声",
+            "title": "五典坡·薛平贵（DJ版）",
+            "singer": "DJ秦声",
+            "opera": "秦腔《五典坡》",
+            "genre": "qinqiang",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%BA%94%E5%85%B8%E5%9D%A1%C2%B7%E8%96%9B%E5%B9%B3%E8%B4%B5%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "八件衣·赵锦堂（DJ版）|DJ秦声",
+            "title": "八件衣·赵锦堂（DJ版）",
+            "singer": "DJ秦声",
+            "opera": "秦腔《八件衣》",
+            "genre": "qinqiang",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%85%AB%E4%BB%B6%E8%A1%A3%C2%B7%E8%B5%B5%E9%94%A6%E5%A0%82%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "下河东·白虎山（DJ版）|DJ火焰",
+            "title": "下河东·白虎山（DJ版）",
+            "singer": "DJ火焰",
+            "opera": "秦腔《下河东》",
+            "genre": "qinqiang",
+            "grade": "B",
+            "bpm": 130,
+            "duration": 196,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%B8%8B%E6%B2%B3%E4%B8%9C%C2%B7%E7%99%BD%E8%99%8E%E5%B1%B1%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "斩单童·单童（DJ版）|DJ秦声",
+            "title": "斩单童·单童（DJ版）",
+            "singer": "DJ秦声",
+            "opera": "秦腔《斩单童》",
+            "genre": "qinqiang",
+            "grade": "C",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%96%A9%E5%8D%95%E7%AB%A5%C2%B7%E5%8D%95%E7%AB%A5%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "虎口缘·宋江（DJ版）|DJ火焰",
+            "title": "虎口缘·宋江（DJ版）",
+            "singer": "DJ火焰",
+            "opera": "秦腔《虎口缘》",
+            "genre": "qinqiang",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%99%8E%E5%8F%A3%E7%BC%98%C2%B7%E5%AE%8B%E6%B1%9F%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "张连卖布·张连（DJ版）|DJ秦声",
+            "title": "张连卖布·张连（DJ版）",
+            "singer": "DJ秦声",
+            "opera": "秦腔《张连卖布》",
+            "genre": "qinqiang",
+            "grade": "C",
+            "bpm": 126,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%BC%A0%E8%BF%9E%E5%8D%96%E5%B8%83%C2%B7%E5%BC%A0%E8%BF%9E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "黑叮本·白玉堂（DJ版）|DJ秦声",
+            "title": "黑叮本·白玉堂（DJ版）",
+            "singer": "DJ秦声",
+            "opera": "秦腔《黑叮本》",
+            "genre": "qinqiang",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E9%BB%91%E5%8F%AE%E6%9C%AC%C2%B7%E7%99%BD%E7%8E%89%E5%A0%82%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "三娘教子·薛玦（DJ版）|DJ秦声",
+            "title": "三娘教子·薛玦（DJ版）",
+            "singer": "DJ秦声",
+            "opera": "秦腔《三娘教子》",
+            "genre": "qinqiang",
+            "grade": "C",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%B8%89%E5%A8%98%E6%95%99%E5%AD%90%C2%B7%E8%96%9B%E7%8E%A6%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "蝴蝶杯·藏舟（DJ版）|DJ火焰",
+            "title": "蝴蝶杯·藏舟（DJ版）",
+            "singer": "DJ火焰",
+            "opera": "秦腔《蝴蝶杯》",
+            "genre": "qinqiang",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%9D%B4%E8%9D%B6%E6%9D%AF%C2%B7%E8%97%8F%E8%88%9F%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "打金枝·金枝玉叶（DJ版）|DJ晋韵",
+            "title": "打金枝·金枝玉叶（DJ版）",
+            "singer": "DJ晋韵",
+            "opera": "晋剧《打金枝》",
+            "genre": "jinju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%89%93%E9%87%91%E6%9E%9D%C2%B7%E9%87%91%E6%9E%9D%E7%8E%89%E5%8F%B6%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "打金枝·长乐宫（DJ版）|DJ算盘",
+            "title": "打金枝·长乐宫（DJ版）",
+            "singer": "DJ算盘",
+            "opera": "晋剧《打金枝》",
+            "genre": "jinju",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%89%93%E9%87%91%E6%9E%9D%C2%B7%E9%95%BF%E4%B9%90%E5%AE%AB%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "小二黑结婚·于福（DJ版）|DJ晋韵",
+            "title": "小二黑结婚·于福（DJ版）",
+            "singer": "DJ晋韵",
+            "opera": "晋剧《小二黑结婚》",
+            "genre": "jinju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%B0%8F%E4%BA%8C%E9%BB%91%E7%BB%93%E5%A9%9A%C2%B7%E4%BA%8E%E7%A6%8F%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "小二黑结婚·清格格（DJ版）|DJ算盘",
+            "title": "小二黑结婚·清格格（DJ版）",
+            "singer": "DJ算盘",
+            "opera": "晋剧《小二黑结婚》",
+            "genre": "jinju",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%B0%8F%E4%BA%8C%E9%BB%91%E7%BB%93%E5%A9%9A%C2%B7%E6%B8%85%E6%A0%BC%E6%A0%BC%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "金水桥·番将（DJ版）|DJ晋韵",
+            "title": "金水桥·番将（DJ版）",
+            "singer": "DJ晋韵",
+            "opera": "晋剧《金水桥》",
+            "genre": "jinju",
+            "grade": "B",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E9%87%91%E6%B0%B4%E6%A1%A5%C2%B7%E7%95%AA%E5%B0%86%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "金水桥·状元（DJ版）|DJ算盘",
+            "title": "金水桥·状元（DJ版）",
+            "singer": "DJ算盘",
+            "opera": "晋剧《金水桥》",
+            "genre": "jinju",
+            "grade": "C",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E9%87%91%E6%B0%B4%E6%A1%A5%C2%B7%E7%8A%B6%E5%85%83%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "双锁柜·胡莲（DJ版）|DJ晋韵",
+            "title": "双锁柜·胡莲（DJ版）",
+            "singer": "DJ晋韵",
+            "opera": "晋剧《双锁柜》",
+            "genre": "jinju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%8F%8C%E9%94%81%E6%9F%9C%C2%B7%E8%83%A1%E8%8E%B2%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "双锁柜·韩夫人（DJ版）|DJ算盘",
+            "title": "双锁柜·韩夫人（DJ版）",
+            "singer": "DJ算盘",
+            "opera": "晋剧《双锁柜》",
+            "genre": "jinju",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%8F%8C%E9%94%81%E6%9F%9C%C2%B7%E9%9F%A9%E5%A4%AB%E4%BA%BA%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "日月图·赵金定（DJ版）|DJ晋韵",
+            "title": "日月图·赵金定（DJ版）",
+            "singer": "DJ晋韵",
+            "opera": "晋剧《日月图》",
+            "genre": "jinju",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%97%A5%E6%9C%88%E5%9B%BE%C2%B7%E8%B5%B5%E9%87%91%E5%AE%9A%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "算粮登殿·老爹爹（DJ版）|DJ算盘",
+            "title": "算粮登殿·老爹爹（DJ版）",
+            "singer": "DJ算盘",
+            "opera": "晋剧《算粮登殿》",
+            "genre": "jinju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%AE%97%E7%B2%AE%E7%99%BB%E6%AE%BF%C2%B7%E8%80%81%E7%88%B9%E7%88%B9%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "帝女花·周世显（DJ版）|DJ粤声",
+            "title": "帝女花·周世显（DJ版）",
+            "singer": "DJ粤声",
+            "opera": "粤剧《帝女花》",
+            "genre": "yueju-gd",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%B8%9D%E5%A5%B3%E8%8A%B1%C2%B7%E5%91%A8%E4%B8%96%E6%98%BE%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "帝女花·香夭（DJ版）|DJ南音",
+            "title": "帝女花·香夭（DJ版）",
+            "singer": "DJ南音",
+            "opera": "粤剧《帝女花》",
+            "genre": "yueju-gd",
+            "grade": "A",
+            "bpm": 120,
+            "duration": 210,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%B8%9D%E5%A5%B3%E8%8A%B1%C2%B7%E9%A6%99%E5%A4%AD%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "紫钗记·李益（DJ版）|DJ狄青",
+            "title": "紫钗记·李益（DJ版）",
+            "singer": "DJ狄青",
+            "opera": "粤剧《紫钗记》",
+            "genre": "yueju-gd",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%B4%AB%E9%92%97%E8%AE%B0%C2%B7%E6%9D%8E%E7%9B%8A%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "紫钗记·霍小玉（DJ版）|DJ粤声",
+            "title": "紫钗记·霍小玉（DJ版）",
+            "singer": "DJ粤声",
+            "opera": "粤剧《紫钗记》",
+            "genre": "yueju-gd",
+            "grade": "A",
+            "bpm": 122,
+            "duration": 208,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%B4%AB%E9%92%97%E8%AE%B0%C2%B7%E9%9C%8D%E5%B0%8F%E7%8E%89%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "牡丹亭·魂游（DJ版）|DJ南音",
+            "title": "牡丹亭·魂游（DJ版）",
+            "singer": "DJ南音",
+            "opera": "粤剧《牡丹亭》",
+            "genre": "yueju-gd",
+            "grade": "B",
+            "bpm": 118,
+            "duration": 212,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%89%A1%E4%B8%B9%E4%BA%AD%C2%B7%E9%AD%82%E6%B8%B8%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "牡丹亭·丽娘（DJ版）|DJ狄青",
+            "title": "牡丹亭·丽娘（DJ版）",
+            "singer": "DJ狄青",
+            "opera": "粤剧《牡丹亭》",
+            "genre": "yueju-gd",
+            "grade": "C",
+            "bpm": 120,
+            "duration": 210,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%89%A1%E4%B8%B9%E4%BA%AD%C2%B7%E4%B8%BD%E5%A8%98%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "关汉卿·玉簪记（DJ版）|DJ粤声",
+            "title": "关汉卿·玉簪记（DJ版）",
+            "singer": "DJ粤声",
+            "opera": "粤剧《关汉卿》",
+            "genre": "yueju-gd",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%85%B3%E6%B1%89%E5%8D%BF%C2%B7%E7%8E%89%E7%B0%AA%E8%AE%B0%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "关汉卿·大漠（DJ版）|DJ南音",
+            "title": "关汉卿·大漠（DJ版）",
+            "singer": "DJ南音",
+            "opera": "粤剧《关汉卿》",
+            "genre": "yueju-gd",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 204,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%85%B3%E6%B1%89%E5%8D%BF%C2%B7%E5%A4%A7%E6%BC%A0%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "游龙戏凤·正德（DJ版）|DJ狄青",
+            "title": "游龙戏凤·正德（DJ版）",
+            "singer": "DJ狄青",
+            "opera": "粤剧《游龙戏凤》",
+            "genre": "yueju-gd",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%B8%B8%E9%BE%99%E6%88%8F%E5%87%A4%C2%B7%E6%AD%A3%E5%BE%B7%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "分飞燕·燕归来（DJ版）|DJ粤声",
+            "title": "分飞燕·燕归来（DJ版）",
+            "singer": "DJ粤声",
+            "opera": "粤剧《分飞燕》",
+            "genre": "yueju-gd",
+            "grade": "C",
+            "bpm": 122,
+            "duration": 206,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%88%86%E9%A3%9E%E7%87%95%C2%B7%E7%87%95%E5%BD%92%E6%9D%A5%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "花为媒·王俊卿（DJ版）|DJ评韵",
+            "title": "花为媒·王俊卿（DJ版）",
+            "singer": "DJ评韵",
+            "opera": "评剧《花为媒》",
+            "genre": "pingju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%8A%B1%E4%B8%BA%E5%AA%92%C2%B7%E7%8E%8B%E4%BF%8A%E5%8D%BF%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "花为媒·王夫人（DJ版）|DJ香莲",
+            "title": "花为媒·王夫人（DJ版）",
+            "singer": "DJ香莲",
+            "opera": "评剧《花为媒》",
+            "genre": "pingju",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%8A%B1%E4%B8%BA%E5%AA%92%C2%B7%E7%8E%8B%E5%A4%AB%E4%BA%BA%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "杨三姐告状·杨三姐（DJ版）|DJ评韵",
+            "title": "杨三姐告状·杨三姐（DJ版）",
+            "singer": "DJ评韵",
+            "opera": "评剧《杨三姐告状》",
+            "genre": "pingju",
+            "grade": "A",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%9D%A8%E4%B8%89%E5%A7%90%E5%91%8A%E7%8A%B6%C2%B7%E6%9D%A8%E4%B8%89%E5%A7%90%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "杨三姐告状·杨二姐（DJ版）|DJ巧儿",
+            "title": "杨三姐告状·杨二姐（DJ版）",
+            "singer": "DJ巧儿",
+            "opera": "评剧《杨三姐告状》",
+            "genre": "pingju",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%9D%A8%E4%B8%89%E5%A7%90%E5%91%8A%E7%8A%B6%C2%B7%E6%9D%A8%E4%BA%8C%E5%A7%90%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "刘巧儿·巧儿（DJ版）|DJ香莲",
+            "title": "刘巧儿·巧儿（DJ版）",
+            "singer": "DJ香莲",
+            "opera": "评剧《刘巧儿》",
+            "genre": "pingju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%88%98%E5%B7%A7%E5%84%BF%C2%B7%E5%B7%A7%E5%84%BF%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "刘巧儿·太阳（DJ版）|DJ评韵",
+            "title": "刘巧儿·太阳（DJ版）",
+            "singer": "DJ评韵",
+            "opera": "评剧《刘巧儿》",
+            "genre": "pingju",
+            "grade": "C",
+            "bpm": 128,
+            "duration": 198,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%88%98%E5%B7%A7%E5%84%BF%C2%B7%E5%A4%AA%E9%98%B3%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "乾坤带·李刚（DJ版）|DJ评韵",
+            "title": "乾坤带·李刚（DJ版）",
+            "singer": "DJ评韵",
+            "opera": "评剧《乾坤带》",
+            "genre": "pingju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%B9%BE%E5%9D%A4%E5%B8%A6%C2%B7%E6%9D%8E%E5%88%9A%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "乾坤带·乾坤（DJ版）|DJ巧儿",
+            "title": "乾坤带·乾坤（DJ版）",
+            "singer": "DJ巧儿",
+            "opera": "评剧《乾坤带》",
+            "genre": "pingju",
+            "grade": "C",
+            "bpm": 124,
+            "duration": 202,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%B9%BE%E5%9D%A4%E5%B8%A6%C2%B7%E4%B9%BE%E5%9D%A4%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "红色联络站·小英（DJ版）|DJ香莲",
+            "title": "红色联络站·小英（DJ版）",
+            "singer": "DJ香莲",
+            "opera": "评剧《红色联络站》",
+            "genre": "pingju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%BA%A2%E8%89%B2%E8%81%94%E7%BB%9C%E7%AB%99%C2%B7%E5%B0%8F%E8%8B%B1%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "败子回头·花翎（DJ版）|DJ评韵",
+            "title": "败子回头·花翎（DJ版）",
+            "singer": "DJ评韵",
+            "opera": "评剧《败子回头》",
+            "genre": "pingju",
+            "grade": "B",
+            "bpm": 126,
+            "duration": 200,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%B4%A5%E5%AD%90%E5%9B%9E%E5%A4%B4%C2%B7%E8%8A%B1%E7%BF%8E%EF%BC%88DJ%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "虞兮叹（戏腔版）|闻人听書",
+            "title": "虞兮叹（戏腔版）",
+            "singer": "闻人听書",
+            "opera": "流行《虞兮叹》",
+            "genre": "pop",
+            "grade": "S",
+            "bpm": 120,
+            "duration": 210,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%99%9E%E5%85%AE%E5%8F%B9%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "主角（戏腔版）|王菲",
+            "title": "主角（戏腔版）",
+            "singer": "王菲",
+            "opera": "流行《主角》",
+            "genre": "pop",
+            "grade": "S",
+            "bpm": 118,
+            "duration": 200,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%B8%BB%E8%A7%92%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "十年人间（戏腔版）|李常超",
+            "title": "十年人间（戏腔版）",
+            "singer": "李常超",
+            "opera": "流行《十年人间》",
+            "genre": "pop",
+            "grade": "S",
+            "bpm": 122,
+            "duration": 277,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%8D%81%E5%B9%B4%E4%BA%BA%E9%97%B4%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "大鱼（戏腔版）|周深",
+            "title": "大鱼（戏腔版）",
+            "singer": "周深",
+            "opera": "流行《大鱼》",
+            "genre": "pop",
+            "grade": "A",
+            "bpm": 118,
+            "duration": 240,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%A4%A7%E9%B1%BC%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "关山酒（戏腔版）|小魂",
+            "title": "关山酒（戏腔版）",
+            "singer": "小魂",
+            "opera": "流行《关山酒》",
+            "genre": "pop",
+            "grade": "A",
+            "bpm": 122,
+            "duration": 210,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%85%B3%E5%B1%B1%E9%85%92%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "不谓侠（戏腔版）|萧忆情",
+            "title": "不谓侠（戏腔版）",
+            "singer": "萧忆情",
+            "opera": "流行《不谓侠》",
+            "genre": "pop",
+            "grade": "A",
+            "bpm": 124,
+            "duration": 240,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E4%B8%8D%E8%B0%93%E4%BE%A0%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "左手指月（戏腔版）|萨顶顶",
+            "title": "左手指月（戏腔版）",
+            "singer": "萨顶顶",
+            "opera": "流行《左手指月》",
+            "genre": "pop",
+            "grade": "A",
+            "bpm": 118,
+            "duration": 230,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%B7%A6%E6%89%8B%E6%8C%87%E6%9C%88%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "芒种（戏腔版）|音阙诗听 / 赵方婧",
+            "title": "芒种（戏腔版）",
+            "singer": "音阙诗听 / 赵方婧",
+            "opera": "流行《芒种》",
+            "genre": "pop",
+            "grade": "A",
+            "bpm": 120,
+            "duration": 216,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%8A%92%E7%A7%8D%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "离人赋（戏腔版）|刘月祺",
+            "title": "离人赋（戏腔版）",
+            "singer": "刘月祺",
+            "opera": "流行《离人赋》",
+            "genre": "pop",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 235,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E7%A6%BB%E4%BA%BA%E8%B5%8B%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "游山恋（女生戏腔版）|陌雪",
+            "title": "游山恋（女生戏腔版）",
+            "singer": "陌雪",
+            "opera": "流行《游山恋》",
+            "genre": "pop",
+            "grade": "B",
+            "bpm": 122,
+            "duration": 224,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%B8%B8%E5%B1%B1%E6%81%8B%EF%BC%88%E5%A5%B3%E7%94%9F%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "千年（女声戏腔版）|平生不晚",
+            "title": "千年（女声戏腔版）",
+            "singer": "平生不晚",
+            "opera": "流行《千年》",
+            "genre": "pop",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 234,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E5%8D%83%E5%B9%B4%EF%BC%88%E5%A5%B3%E5%A3%B0%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "西楼别序（戏腔版）|刘月祺",
+            "title": "西楼别序（戏腔版）",
+            "singer": "刘月祺",
+            "opera": "流行《西楼别序》",
+            "genre": "pop",
+            "grade": "A",
+            "bpm": 120,
+            "duration": 227,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%A5%BF%E6%A5%BC%E5%88%AB%E5%BA%8F%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "戏凤（戏腔版）|斯兰 / 董家林",
+            "title": "戏凤（戏腔版）",
+            "singer": "斯兰 / 董家林",
+            "opera": "流行《戏凤》",
+            "genre": "pop",
+            "grade": "B",
+            "bpm": 124,
+            "duration": 291,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E6%88%8F%E5%87%A4%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "踏山河（戏腔版）|是七叔呢",
+            "title": "踏山河（戏腔版）",
+            "singer": "是七叔呢",
+            "opera": "流行《踏山河》",
+            "genre": "pop",
+            "grade": "A",
+            "bpm": 126,
+            "duration": 168,
+            "scenes": [
+                "guangchang"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%B8%8F%E5%B1%B1%E6%B2%B3%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
+        },
+        {
+            "key": "辞九门回忆（戏腔版）|解忧草 / 冰幽",
+            "title": "辞九门回忆（戏腔版）",
+            "singer": "解忧草 / 冰幽",
+            "opera": "流行《辞九门回忆》",
+            "genre": "pop",
+            "grade": "B",
+            "bpm": 120,
+            "duration": 210,
+            "scenes": [
+                "manyao"
+            ],
+            "source_url": "https://www.douyin.com/search/%E8%BE%9E%E4%B9%9D%E9%97%A8%E5%9B%9E%E5%BF%86%EF%BC%88%E6%88%8F%E8%85%94%E7%89%88%EF%BC%89"
         }
     ],
     "charts": {
